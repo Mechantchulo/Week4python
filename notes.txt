@@ -1,0 +1,15 @@
+Computer Networking Basics
+
+1. The OSI model has 7 layers:
+   - Physical
+   - Data Link
+   - Network
+   - Transport
+   - Session
+   - Presentation
+   - Application
+
+2. TCP/IP is the most widely used networking model.
+3. IP addresses can be IPv4 (32-bit) or IPv6 (128-bit).
+4. Routers forward packets between networks.
+5. Switches forward frames within the same network.
